@@ -1,0 +1,3 @@
+Backlog
+Diseño
+Retrospectiva
