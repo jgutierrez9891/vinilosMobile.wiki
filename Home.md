@@ -1,4 +1,3 @@
-Welcome to the vinilosMobile wiki!
 ##  Información del equipo de desarrollo
 | Proyecto                          | Vinilos Mobile                |
 |-----------------------------------|------------------------------|
