@@ -17,4 +17,5 @@ Véase el Projecto de este repositorio
 Vease diseño en Figma
 [Figma VinilosMobile](https://www.figma.com/file/sGu9dJ5y4Haj5CdHLHul1N/Vinilos-team?node-id=0%3A1)
 
-Retrospectiva
+## Retrospectiva
+Vease retrospectiva en Miro [Retrospectiva](https://miro.com/app/board/uXjVPTwtcJw=/)
