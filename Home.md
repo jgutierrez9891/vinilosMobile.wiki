@@ -1,7 +1,3 @@
-##  Información del equipo de desarrollo
-| Proyecto                          | Vinilos Mobile                |
-|-----------------------------------|------------------------------|
-| Grupo                             | Grupo ?                      |
 
 ## Integrantes
 | Nombre                            | Correo                       | Rol                       |
