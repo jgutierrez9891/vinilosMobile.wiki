@@ -10,10 +10,10 @@ Vease diseño en Figma
 Vease retrospectiva en Miro [Retrospectiva](https://miro.com/welcomeonboard/a1N1RkFjRmdNYnNveElSQ1hhdVhyQU1oZjhKSHdUaGVUakU4NHEwaWJNZnJBUEN2cGZBVVhONXB4OUdFRUJVTHwzNDU4NzY0NTMxMzkzMTU4NzAzfDI=?share_link_id=301394440601)
 
 ## Evidencia de reuniones
-#Semana 1
+Semana 1
 
 https://uniandes-my.sharepoint.com/:w:/g/personal/j_gutierrezl_uniandes_edu_co/EQTwLl-_zXZPjzYEsOnn5uMBCs0pKx39Olvj_SntJ2efAQ?e=4G25Hj
 
-#Semana 2
+Semana 2
 
 https://uniandes-my.sharepoint.com/personal/j_gutierrezl_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fj%5Fgutierrezl%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FDaily%20meeting%2D20221018%5F192622%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&ga=1
