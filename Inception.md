@@ -11,6 +11,7 @@ Vease retrospectiva en Miro [Retrospectiva](https://miro.com/welcomeonboard/a1N1
 
 ## Evidencia de reuniones
 #Semana 1
+
 https://uniandes-my.sharepoint.com/:w:/g/personal/j_gutierrezl_uniandes_edu_co/EQTwLl-_zXZPjzYEsOnn5uMBCs0pKx39Olvj_SntJ2efAQ?e=4G25Hj
 
 #Semana 2
