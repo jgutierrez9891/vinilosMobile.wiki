@@ -7,7 +7,7 @@ Vease diseño en Figma
 [Figma VinilosMobile](https://www.figma.com/file/sGu9dJ5y4Haj5CdHLHul1N/Vinilos-team?node-id=0%3A1)
 
 ## Retrospectiva
-Vease retrospectiva en Miro [Retrospectiva](https://miro.com/welcomeonboard/SkdnQTIxQjZlSXIxR1NpSzNRc2ROUGl3c3d6ZnprTkptR0hGM3pXdkdMSE15cVZ0UTV4WDZHT0hPcExOT0pjVHwzNDU4NzY0NTMxMDUzMjQxNTc2fDI=?share_link_id=563906758046)
+Vease retrospectiva en Miro [Retrospectiva](https://miro.com/app/board/uXjVPJ9RhEo=/?share_link_id=664387135903)
 
 ## Evidencia de reuniones
 Semana 1
