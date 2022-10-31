@@ -14,3 +14,4 @@ Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://unia
 ### Modelo de paquetes
 
 ### Modelo de clases
+![class-diagram](https://user-images.githubusercontent.com/99044401/198909850-d1c0ad4a-60a4-48dc-8d6a-6bede9a93a0e.jpeg)
