@@ -17,5 +17,10 @@ Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://unia
 ### Modelo de clases
 ![class-diagram](https://user-images.githubusercontent.com/99044401/198909850-d1c0ad4a-60a4-48dc-8d6a-6bede9a93a0e.jpeg)
 
+## Evidencia de reuniones
+Semana 1
+[Acta](https://uniandes.sharepoint.com/:w:/s/Daily/EVdIM-DozAFPpF8SnC6eDEABN8feYo-YEjbkb4JxjIaynw?e=uOWeaZ)
 
+Semana 2
+[Acta]
 
