@@ -15,7 +15,8 @@ Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://unia
 ![ArquitecturaVinylsApp drawio](https://user-images.githubusercontent.com/98658179/198904438-726130c1-8c60-48ed-a1b4-4fe2677af3df.png)
 
 ### Modelo de paquetes
-![Digrama de paquetes](https://user-images.githubusercontent.com/98657713/198915068-05927c7e-8df9-4819-a682-245525809363.jpg)
+![Modelo de paquetes](https://user-images.githubusercontent.com/98657713/200150510-8fcd8be5-dc90-4fe9-ba89-ecca39d63d26.jpg)
+
 
 ### Modelo de clases
 ![class-diagram](https://user-images.githubusercontent.com/99044401/198909850-d1c0ad4a-60a4-48dc-8d6a-6bede9a93a0e.jpeg)
