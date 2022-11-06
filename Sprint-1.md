@@ -18,8 +18,11 @@ Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://unia
 ![Modelo de paquetes](https://user-images.githubusercontent.com/98657713/200150510-8fcd8be5-dc90-4fe9-ba89-ecca39d63d26.jpg)
 
 
-### Modelo de clases
+### Modelo de clases Backend
 ![class-diagram](https://user-images.githubusercontent.com/99044401/198909850-d1c0ad4a-60a4-48dc-8d6a-6bede9a93a0e.jpeg)
+
+### Modelo de clases App
+
 
 ## Evidencia de reuniones
 Semana 1
