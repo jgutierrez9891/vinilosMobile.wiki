@@ -1,5 +1,5 @@
 ## APK para instalación
-
+[APK](https://github.com/jgutierrez9891/vinilosMobile/blob/main/app-debug.apk)
 
 ## Historias de usuario implementadas
 
