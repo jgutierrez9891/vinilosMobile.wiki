@@ -23,6 +23,12 @@ Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://unia
 
 ### Modelo de clases App
 
+### Clase Álbum
+<img width="1045" alt="modelo_album" src="https://user-images.githubusercontent.com/98668548/200151573-72e82ba8-a069-46ff-ba87-1d9344910b5b.png">
+
+### Clase Artista
+<img width="764" alt="modelo_artist" src="https://user-images.githubusercontent.com/98668548/200151577-22b70ebf-d7fc-4442-95aa-5c1a87304182.png">
+
 
 ## Evidencia de reuniones
 Semana 1
