@@ -3,9 +3,9 @@
 
 ## Historias de usuario implementadas
 
-### HU01: Consultar el catálogo de álbumes
-### HU03: Consultar el listado de artistas
-### HU09: Inicio de la aplicación
+#### HU01: Consultar el catálogo de álbumes
+#### HU03: Consultar el listado de artistas
+#### HU09: Inicio de la aplicación
 
 ## Retrospectiva
 
