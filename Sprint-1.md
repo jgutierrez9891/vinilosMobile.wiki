@@ -25,5 +25,6 @@ Semana 1
 [Acta](https://uniandes.sharepoint.com/:w:/s/Daily/EVdIM-DozAFPpF8SnC6eDEABN8feYo-YEjbkb4JxjIaynw?e=uOWeaZ)
 
 Semana 2
-[Acta]
+[Acta](https://github.com/jgutierrez9891/vinilosMobile/files/9944990/Acta.de.reunion.-.Semana.2.pdf)
+
 
