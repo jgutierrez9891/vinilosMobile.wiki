@@ -4,8 +4,44 @@
 ## Historias de usuario implementadas
 
 #### HU01: Consultar el catálogo de álbumes
+Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan
+
+Criterios de aceptación
+
+1. Al seleccionar la opción "Álbumes" del menú principal, el usuario debe visualizar en la parte superior la palabra "Albumes" para indicar al usuario en que lugar de la aplicación se encuentra ubicado. Luego aparecerá un subtítulo seguido del listado de todos los álbumes que están disponibles.
+2. Por cada álbum mostrado en el catalogo se deben visualizar el nombre del álbum y la portada del álbum.
+3. El tamaño de las portadas de los álbumes debe estar ajustado a la pantalla para una mejor experiencia de usuario.
+4. La lista debe estar ordenada por orden alfabético de acuerdo al nombre del álbum.
+5. Para desplazarse por el catálogo de álbumes se debe hacer scroll down o scroll up.
+6. En la ventana debe haber disponible un link o botón que permita al usuario coleccionista crear un nuevo álbum
+
 #### HU03: Consultar el listado de artistas
+Descripción
+
+Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan
+
+Criterios de aceptación
+
+1. Al hacer clic en la opción "Artistas" del menú se debe presentar una vista con la lista de los artistas disponibles
+2. La lista debe presentar el nombre del artista y una foto miniatura del mismo
+3. La lista debe estar ordenada alfabéticamente por el nombre del artista
+4. Se debe poder hacer scrolldown infinito sobre la lista
+
 #### HU09: Inicio de la aplicación
+Descripción
+
+Como usuario quiero que al iniciar la aplicación se me pida seleccionar el rol con el cual quiero ingresar para poder interactuar con la app solamente con las opciones relacionadas con el rol
+
+Criterios de aceptación
+
+1. Al iniciar la aplicación se debe presentar una primera pantalla en la cual se debe poder seleccionar el rol bajo el cual se quiere interactuar con la app
+2. Se debe poder seleccionar solamente un rol de las opciones disponibles
+3. Después de seleccionar el rol, se debe poder hacer click en algún botón para iniciar la interacción con las opciones disponibles
+4. Se debe habilitar un menú "hamburguesa" con las siguientes opciones:
+* Artistas
+* Álbumes
+* Coleccionistas
+
 
 ## Retrospectiva
 Enlace a retrospectiva en Miro [Ir a Enlace](https://miro.com/app/board/uXjVPJ9RhEo=/?share_link_id=664387135903)
