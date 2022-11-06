@@ -8,12 +8,13 @@
 #### HU09: Inicio de la aplicación
 
 ## Retrospectiva
+Enlace a retrospectiva en Miro [Ir a Enlace](https://miro.com/app/board/uXjVPJ9RhEo=/?share_link_id=664387135903)
 
 ## Estrategia de pruebas
 Véase estrategia de pruebas Iteración # 1 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_gutierrezl_uniandes_edu_co/EdK2MtHmwT1IhPsfVMwLXQkBzfkrepwUh9TSS3p7r7TCeQ?e=Pypw5s)
 
 ## Inventario de pruebas
-[Inventario de pruebas realizadas](https://uniandes-my.sharepoint.com/:x:/g/personal/j_gutierrezl_uniandes_edu_co/EZwXY6HBzZlMntO4x_Tw9gkBIBTNVq8irO0Wpqx8eGGokQ?e=tuFGLr)
+Inventario de pruebas realizadas [Ir a enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/j_gutierrezl_uniandes_edu_co/EZwXY6HBzZlMntO4x_Tw9gkBIBTNVq8irO0Wpqx8eGGokQ?e=tuFGLr)
 
 ## Diseño arquitectónico
 ### Modelo de componentes
