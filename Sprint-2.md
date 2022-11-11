@@ -8,5 +8,5 @@ Retrospectiva [Acceso al link de Miro]  (https://miro.com/welcomeonboard/amxjTUZ
 
 ## Acta de reunión
 
-Link al acta de reunión [Ir al link] 
+Link al acta de reunión
 [Acta de reunión - Semana 5.pdf](https://github.com/jgutierrez9891/vinilosMobile/files/9986271/Acta.de.reunion.-.Semana.5.pdf)
