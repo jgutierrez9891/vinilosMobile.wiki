@@ -9,4 +9,4 @@ Link a la retrospectiva en Miro  [Ir al link](https://miro.com/welcomeonboard/am
 ### Acta de reunión
 
 Link al acta de reunión
-[Ir al link](https://github.com/jgutierrez9891/vinilosMobile/files/9986271/Acta.de.reunion.-.Semana.5.pdf)
+[Ir al link](https://uniandes.sharepoint.com/:w:/s/Daily/ESRnQoEg42hFk3ZpWy3W_oUBhN4JVMRLwO5bOr9XGfA--Q?e=KvGRfh)
