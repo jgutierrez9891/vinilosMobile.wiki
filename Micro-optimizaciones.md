@@ -29,4 +29,5 @@ A continuación, se listan las micro-optimizaciones realizadas en el proyecto Vi
 |  res.values.strings.xml: 6| Cadena que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
 |  res.values.strings.xml: 9| Cadena que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
 |  res.values.strings.xml: 11| Cadena que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
+|  vinylsappg21/network/NetworkServiceAdapter.kt: | Optimización constructor y creación de objetos en ciclo de consulta de datos al backend|2a332178ec9b7276dd76a67da96e9643f4e87449|
 ||||
