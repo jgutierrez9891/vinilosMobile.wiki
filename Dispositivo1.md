@@ -1,6 +1,5 @@
 # Perfilamiento
 
-## Dispositivo 1:
 **Modelo:** Xiaomi Mi 8 Lite
 
 **Version del sistema operativo:** Android: 10 (Q)
