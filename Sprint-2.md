@@ -75,4 +75,4 @@ Semana 1
 [Acta](https://uniandes.sharepoint.com/:w:/s/Daily/ESRnQoEg42hFk3ZpWy3W_oUBhN4JVMRLwO5bOr9XGfA--Q?e=KvGRfh)
 
 Semana 2
-[Acta]()
+[Acta](https://uniandes.sharepoint.com/:w:/r/sites/Daily/Documentos%20compartidos/Mobile/Semana%203/Acta%20de%20reuni%C3%B3n%20-%20Semana%206.docx?d=wf529d1ef6a6e45f79297f56a663218d5&csf=1&web=1&e=TgbJAF)
