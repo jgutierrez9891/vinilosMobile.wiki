@@ -28,7 +28,7 @@
 
 **Energía:** En el uso de energía los valores de consumo más altos se da presentan en tres momentos principalmente: cuando se inicia la aplicación, al abrir la actividad del listado de álbumes y luego al ver el detalle de un álbum. Este consumo de energía se da principalmente por la renderización de la vista en la pantalla para mostrar las imagenes.
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877520-9c03205d-c210-46a4-bdb9-4f6dcdc261c8.png">
+![image](https://user-images.githubusercontent.com/98657713/202932975-c4d37e57-6301-4506-a6de-1201f7591486.png)
 
 **Red:** Respecto al uso de la red se observa un flujo de datos que corresponde a la petición para consultar los albumes disponibles.
 
