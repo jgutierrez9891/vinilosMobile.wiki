@@ -71,6 +71,10 @@ Inventario de pruebas realizadas [Ir a enlace](https://uniandes-my.sharepoint.co
 ### Clase Artista
 <img width="764" alt="modelo_artist" src="https://user-images.githubusercontent.com/98668548/200151577-22b70ebf-d7fc-4442-95aa-5c1a87304182.png">
 
+### Calse Collecionista
+<img width="764" alt="modelo_collector" src="https://user-images.githubusercontent.com/98657713/202877343-bf3de366-82ca-4b4c-a6c7-10ca22803432.jpg">
+
+
 
 ## Evidencia de reuniones
 Semana 1
