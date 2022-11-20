@@ -70,11 +70,3 @@ Inventario de pruebas realizadas [Ir a enlace](https://uniandes-my.sharepoint.co
 
 ### Clase Artista
 <img width="764" alt="modelo_artist" src="https://user-images.githubusercontent.com/98668548/200151577-22b70ebf-d7fc-4442-95aa-5c1a87304182.png">
-
-
-## Evidencia de reuniones
-Semana 3
-[Acta](https://uniandes.sharepoint.com/:w:/s/Daily/EVdIM-DozAFPpF8SnC6eDEABN8feYo-YEjbkb4JxjIaynw?e=uOWeaZ)
-
-Semana 4
-[Acta](https://github.com/jgutierrez9891/vinilosMobile/files/9944990/Acta.de.reunion.-.Semana.2.pdf)
