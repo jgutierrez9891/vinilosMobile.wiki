@@ -12,7 +12,7 @@
 
 #### 
 
-Ingreso al listado de albumes y ver el detalle de un álbum
+### - Ingreso al listado de albumes y ver el detalle de un álbum
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877464-bedae6a4-5cd9-42fc-9a21-b0fc1e990c32.png">
 
@@ -33,7 +33,7 @@ Ingreso al listado de albumes y ver el detalle de un álbum
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877958-798eb9b0-cd3d-4594-8757-40b882e2d3bb.png">
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877629-cc8cddc5-8d9b-4012-bc2c-7c7491259620.png">
 
-#### Ingresar al listado de artistas y ver el detalle de un artista
+### - Ingresar al listado de artistas y ver el detalle de un artista
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877996-204726c5-9e57-4338-9674-a9464cfaf207.png">
 
@@ -58,7 +58,7 @@ Ingreso al listado de albumes y ver el detalle de un álbum
 
 #### 
 
-Ingreso al listado de albumes y ver el detalle de un álbum
+### - Ingreso al listado de albumes y ver el detalle de un álbum
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202923595-3978e8d1-a979-4987-8455-5d8f3ff40832.png">
 
@@ -79,7 +79,7 @@ Ingreso al listado de albumes y ver el detalle de un álbum
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924266-692f6579-a93e-4a52-9c13-8643b73d640a.png">
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924774-330410a3-8876-4887-a291-187be5ff3919.png">
 
-#### Ingresar al listado de artistas y ver el detalle de un artista
+### - Ingresar al listado de artistas y ver el detalle de un artista
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924830-9a7af58d-5f1a-4634-b29b-2239d81956ce.png">
 
