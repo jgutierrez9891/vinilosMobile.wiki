@@ -73,10 +73,10 @@ Inventario de pruebas realizadas [Ir a enlace](https://uniandes-my.sharepoint.co
 
 
 ## Evidencia de reuniones
-Semana 1
+Semana 5
 [Acta](https://uniandes.sharepoint.com/:w:/s/Daily/EVdIM-DozAFPpF8SnC6eDEABN8feYo-YEjbkb4JxjIaynw?e=uOWeaZ)
 
-Semana 2
+Semana 6
 [Acta](https://github.com/jgutierrez9891/vinilosMobile/files/9944990/Acta.de.reunion.-.Semana.2.pdf)
 
 
