@@ -9,9 +9,12 @@
 
 **CPU:** Octa-core Max 2.2GHz
 
-Pruebas de perfilamiento antes de la implementación de las microoptimizaciones
+## Pruebas de perfilamiento antes de la implementación de las microoptimizaciones
 
-#### Ingreso al listado de albumes y ver el detalle de un álbum
+#### 
+
+Ingreso al listado de albumes y ver el detalle de un álbum
+
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877464-bedae6a4-5cd9-42fc-9a21-b0fc1e990c32.png">
 
 **CPU:** En esta imagen se aprecia el uso de la CPU, principalmente el incremento en tres puntos importantes: al iniciar la aplicación, al seleccionar  el tipo de usuario invitado y al seleccionar un álbum
