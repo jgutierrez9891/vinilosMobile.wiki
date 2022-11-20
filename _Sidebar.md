@@ -8,4 +8,5 @@
 ### [Micro optimizaciones](Micro-optimizaciones)
 ### [Perfilamiento](Perfilamiento)
 #### [Dispositivo1](Dispositivo1)
+#### [Dispositivo2](Dispositivo2)
 ## [Sprint 3](Sprint-3)
