@@ -14,15 +14,15 @@
 
 #### 
 
-### - Ingreso al listado de albumes y ver el detalle de un álbum
+### - Ingreso al listado de albumes 
 
 ![image](https://user-images.githubusercontent.com/98657713/202932801-3c68535a-43c2-4dbd-921e-e3156ca68e76.png)
 
-**CPU:** En esta imagen se aprecia el uso de la CPU, principalmente el incremento en tres puntos importantes: al iniciar la aplicación, al seleccionar  el tipo de usuario invitado y al seleccionar un álbum
+**CPU:** En esta imagen se aprecia el uso de la CPU, principalmente el incremento en dos puntos importantes: al iniciar la aplicación, al seleccionar  el tipo de usuario invitado y al redirigirse al listado de albums
 
 ![image](https://user-images.githubusercontent.com/98657713/202932898-48b1407d-42ba-43ba-bd75-0a09ff1ec2e1.png)
 
-**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo al cargar el listado de álbumes, llegando a un valor máximo de 104,3MB, para luego disminuir un poco al cambiar a la vista del detalle del album:
+**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo al cargar el listado de álbumes, llegando a un valor máximo de 117MB, para luego disminuir un poco al cambiar a la vista del detalle del album:
 
 ![image](https://user-images.githubusercontent.com/98657713/202932920-d39e02ed-9509-479d-a635-9fe3305a5a12.png)
 
@@ -36,24 +36,23 @@
 
 ### - Ingresar al listado de artistas y ver el detalle de un artista
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877996-204726c5-9e57-4338-9674-a9464cfaf207.png">
+![image](https://user-images.githubusercontent.com/98657713/202933113-ff338b81-4878-4fb3-9ab1-4ab47258509a.png)
 
-**CPU:** El consumo de procesamiento se observa con un mayor impacto al momento de cargar el listado de albumes, llegando al 19% de la capacidad total del dispositivo, con 37 hilos en ejecución:
+**CPU:** El consumo de procesamiento se observa con un mayor impacto al momento de cargar el listado de albumes, llegando al 11% de la capacidad total del dispositivo, con 61 hilos en ejecución:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202878220-a47f30b6-d748-47df-82aa-b5afe4a86791.png">
+![image](https://user-images.githubusercontent.com/98657713/202933133-a4d5ce3f-1256-46ef-b206-c2b22c5be761.png)
 
-**Memoria:** Respecto al uso de memoria se alcanza un valor pico de 109.6MB, ya que en este punto ya la aplicación ha almacenado la información obtenido tanto de álbumes como de artistas.
+**Memoria:** Respecto al uso de memoria se alcanza un valor pico de 133MB, ya que en este punto ya la aplicación ha almacenado la información obtenido tanto de álbumes como de artistas.
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202878041-6be0ccf9-8cba-423b-9ffa-1d0d3b548e4d.png">
+![image](https://user-images.githubusercontent.com/98657713/202933144-59d99b7d-406e-43d9-9d52-79ba03a370ec.png)
 
 **Energia:** El consumo de energía se incrementa cuando se selección la opción del listado de artistas del menú y cuando se accede al detalle de uno de estos, sin embargo es valor es ligeramente menor al obtenido cuando se carga la vista de albumes, tal vez por la menor cantidad de elementos e imagenes que debe renderizar en la pantalla:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202878065-77455104-8749-40ab-94c5-96f8b134d13f.png">
+![image](https://user-images.githubusercontent.com/98657713/202933162-5edea056-73e4-4f70-8447-3c31d3a2ad6b.png)
 
 **Red:** El tráfico de datos se observa como genera un pico al realizar la petición a la API de retornar los artistas, aunque la cantidad de datos transmitidos y recibidos es menor a la de la petición enviada al API de álbumes:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202878093-de0b2da2-bb0d-40e2-a9fa-a3a0688c85de.png">
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202878104-e376a511-5531-449f-b209-0d55255afb77.png">
+![image](https://user-images.githubusercontent.com/98657713/202933183-cf3d80d8-e56d-48a5-838a-edadbbff1a7f.png)
 
 ## Pruebas de perfilamiento después de la implementación de las microoptimizaciones
 
