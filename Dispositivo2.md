@@ -32,7 +32,7 @@
 
 **Red:** Respecto al uso de la red se observa un flujo de datos que corresponde a la petición para consultar los albumes disponibles.
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877958-798eb9b0-cd3d-4594-8757-40b882e2d3bb.png">
+![image](https://user-images.githubusercontent.com/98657713/202933016-8c628c2c-0068-4b09-b7b8-625f8ca562f3.png)
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877629-cc8cddc5-8d9b-4012-bc2c-7c7491259620.png">
 
 ### - Ingresar al listado de artistas y ver el detalle de un artista
