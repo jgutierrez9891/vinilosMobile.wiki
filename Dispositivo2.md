@@ -1,14 +1,14 @@
 # Perfilamiento
 
-**Modelo:** Xiaomi Mi 8 Lite
+**Modelo:** Redmi Note 8 Pro
 
-**Version del sistema operativo:** Android: 10 (Q)
+**Version del sistema operativo:** Android: 11 (Q)
 
 **Memoria RAM:** 6GB
 
-**Disco Duro:** 128GB
+**Disco Duro:** 64GB
 
-**CPU:** Octa-core Max 2.2GHz
+**CPU:** Octa-core Max 2.05GHz
 
 ## Pruebas de perfilamiento antes de la implementación de las microoptimizaciones
 
