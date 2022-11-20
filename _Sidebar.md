@@ -2,7 +2,7 @@
 --------------
 ## [Inception](Inception)
 ## [Sprint 1](Sprint-1)
-### [Reflexión estimación iteración 1](Micro-optimizaciones)
+### [Reflexión estimación iteración 1](Reflexión-estimación-iteración-1)
 ### [Gráfico de velocidad iteración 1](Gráfica-de-velocidad-iteración-1)
 ## [Sprint 2](Sprint-2)
 ### [Micro optimizaciones](Micro-optimizaciones)
