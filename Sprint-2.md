@@ -1,5 +1,5 @@
 ## APK para instalación
-[APK](https://github.com/jgutierrez9891/vinilosMobile/blob/main/app/release/app-release.apk)
+[APK]()
 
 ## Historias de usuario implementadas
 
