@@ -20,7 +20,7 @@
 
 **CPU:** En esta imagen se aprecia el uso de la CPU, principalmente el incremento en tres puntos importantes: al iniciar la aplicación, al seleccionar  el tipo de usuario invitado y al seleccionar un álbum
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202877499-c2b2ffc7-67f5-431d-b112-e96127580e8d.png">
+![image](https://user-images.githubusercontent.com/98657713/202932898-48b1407d-42ba-43ba-bd75-0a09ff1ec2e1.png)
 
 **Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo al cargar el listado de álbumes, llegando a un valor máximo de 104,3MB, para luego disminuir un poco al cambiar a la vista del detalle del album:
 
