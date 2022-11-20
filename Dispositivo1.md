@@ -4,7 +4,9 @@
 
 **Version del sistema operativo:** Android: 10 (Q)
 
-**Memoria RAM:** 128GB
+**Memoria RAM:** 6GB
+
+**Disco Duro:** 128GB
 
 **CPU:** Octa-core Max 2.2GHz
 
