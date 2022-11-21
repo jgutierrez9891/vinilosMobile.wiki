@@ -42,7 +42,9 @@ Como usuario visitante quiero ver el listado de coleccionistas para escoger los 
 Enlace a retrospectiva en Miro [Ir a Enlace]()
 
 ## Estrategia de pruebas
-Véase estrategia de pruebas Iteración # 2 [Estrategia de pruebas]()
+Véase estrategia de pruebas Iteración # 2 
+
+[EstrategiaDePruebas_Iteracion2.pdf](https://github.com/jgutierrez9891/vinilosMobile/files/10052595/EstrategiaDePruebas_Iteracion2.pdf)
 
 ## Inventario de pruebas
 Inventario de pruebas realizadas [Ir a enlace]()
