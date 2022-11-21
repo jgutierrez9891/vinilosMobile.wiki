@@ -13,7 +13,7 @@ Como usuario visitante quiero ver el detalle de un álbum para ampliar la inform
 3. El usuario podrá hacer scroll sobre la pantalla para visualizar toda la información si no es mostrada completamente.
 4. El usuario debe tener una opción de tipo botón o link en la pantalla para regresar al catálogo de álbumes.
 
-### HU04:  Consular la información detallada de un artista
+### HU04:  Consultar la información detallada de un artista
 #### Descripción
 Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él
 
