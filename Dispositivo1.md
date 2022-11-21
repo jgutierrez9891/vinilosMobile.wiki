@@ -62,43 +62,40 @@
 
 ### - Ingreso al listado de albumes y ver el detalle de un álbum
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202923595-3978e8d1-a979-4987-8455-5d8f3ff40832.png">
+![image](https://user-images.githubusercontent.com/98657713/202934183-d9720dc1-0413-422a-a650-b64e14f706af.png)
 
-**CPU:** En esta imagen se aprecia el uso de la CPU, alcanzando un valor pico de 17% de la aplicación cuando se ingresa a la lista de álbumes puesto que se tiene que renderizar el listado de albumes y sus imagenes. Este valor se aprecia ligeramente menor al obtenido antes de las optimizaciones: 
+**CPU:** En esta imagen se aprecia el uso de la CPU, alcanzando un valor pico de 13% de la aplicación cuando se ingresa a la lista de álbumes puesto que se tiene que renderizar el listado de albumes y sus imagenes. Este valor se aprecia ligeramente menor al obtenido antes de las optimizaciones: 
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202923641-e025dd1d-6d11-4d57-859b-597947c732da.png">
+![image](https://user-images.githubusercontent.com/98657713/202934280-b94a8148-25c2-4354-be8a-f866c5b66644.png)
 
-**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo respecto a la versión sin micro-optimizaciones, alcanzando un valor de 105.9MB, dado principalmente por un aumento en la memoria utilizada por el código de la aplicación, pues pasó de 33.6MB a 35MB:
+**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo respecto a la versión sin micro-optimizaciones, alcanzando un valor de 109.8MB:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924440-07cecd50-66a1-4fa4-be0e-f95423e57f94.png">
+![image](https://user-images.githubusercontent.com/98657713/202934309-008743fe-1d8b-475d-91a9-a0264b023a77.png)
 
 **Energía:** En el uso de energía se mantiene el consumo más alto durante los cambios de actividad/fragmento al renderizar las imagenes, detacando ligeramente el del listado de álbumes y teniendo una estrecha relación con el procesamiento de la CPU:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202923770-ed781d07-87c3-4610-a73d-1b5da2ffc3d9.png">
+![image](https://user-images.githubusercontent.com/98657713/202934405-01b2f7dd-d0ac-4e4a-bd28-5b6ca872f793.png)
 
 **Red:** El tráfico de datos se observa no manifiesta un cambio significativo, dado que se sigue generando un flujo de datos al llamar a la API de albumes para retornar el listado:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924266-692f6579-a93e-4a52-9c13-8643b73d640a.png">
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924774-330410a3-8876-4887-a291-187be5ff3919.png">
+![image](https://user-images.githubusercontent.com/98657713/202934754-86c50bf9-3f31-4865-bb01-7c2ec7336e61.png)
 
 ### - Ingresar al listado de artistas y ver el detalle de un artista
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924830-9a7af58d-5f1a-4634-b29b-2239d81956ce.png">
+![image](https://user-images.githubusercontent.com/98657713/202934797-2dc041ea-f2ac-4b7c-ade8-a3c3b0750574.png)
 
-**CPU:** En esta imagen se aprecia el uso de la CPU al seleccionar la opción de artistas del menú alcanzando un 16% de uso de la aplicación de los recursos de procesamiento con 46 hilos en ejecución y un 15% con 43 hilos cuando se selecciona un artista para ver su detalle:
+**CPU:** En esta imagen se aprecia el uso de la CPU al seleccionar la opción de artistas del menú alcanzando un 16% de uso de la aplicación de los recursos de procesamiento con 63 hilos en ejecución y un 15% con 63 hilos cuando se selecciona un artista para ver su detalle:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202925034-8309dc83-6ccc-4fb1-818d-d51c13f048f8.png">
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202924973-8048bf48-f94f-4dbd-8fee-82fec7e666da.png">
+![image](https://user-images.githubusercontent.com/98657713/202934826-627a49f8-2006-4b29-b5c6-95b278657f82.png)
 
-**Memoria:** Respecto al consumo de memoria se nota una importante redución de consumo, al pasar de 109.6MB sin micro-optimizaciones a 108MB con micro-optimizaciones. Esta reducción se observa principalmente en el consumo de las características nativas de la aplicación, que ahora es de 31.9MB:
+**Memoria:** Respecto al consumo de memoria se nota una importante redución de consumo, al pasar a 126mb con micro-optimizaciones. Esta reducción se observa principalmente en el consumo de las características nativas de la aplicación:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202925128-e086ac1a-eed8-4da2-b9e4-d999f7f4dffa.png">
+![image](https://user-images.githubusercontent.com/98657713/202934878-3fd013ec-266e-407d-987d-ec5c7b760cfc.png)
 
 **Energía:** En el uso de energía se observa en este caso un mayor pico al desplegar el menú para elegir la opción de artistas, aunque no existen cambios considerables respecto a la versión sin micro-optimizaciones:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202925279-1b8f0471-fe4b-4740-b4bb-7ba9914aa741.png">
+![image](https://user-images.githubusercontent.com/98657713/202934926-4e19271f-58d5-48cc-a461-934bb09c805f.png)
 
-**Red:** Con relación al consumo de red, se observa el mismo comportamiento, dado que se siguen enviandos los mismos datos para consultar el listado de artistas a la API:
+**Red:** Con relación al consumo de red, se observa un mejor comportamiento, dado el uso de caches:
 
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202925463-261aeb03-60bc-4b92-aad5-23466eb68a48.png">
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/98668548/202925431-2e8f3786-0285-482f-915b-c70ca600bbc4.png">
+![image](https://user-images.githubusercontent.com/98657713/202934946-4308902c-2e2c-4f83-99c5-1aeba5f31ded.png)
