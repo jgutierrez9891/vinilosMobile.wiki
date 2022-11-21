@@ -33,7 +33,7 @@ Como usuario visitante quiero ver el listado de coleccionistas para escoger los 
 
 #### Criterios de aceptación
 1. Al hacer clic en la opción "Coleccionistas" del menú se debe presentar una vista con la lista de los Coleccionistas disponibles
-2. La lista debe presentar el nombre del Coleccionistas y su telefono.
+2. La lista debe presentar el nombre del Coleccionistas y su correo.
 3. La lista debe estar ordenada alfabéticamente por el nombre del Coleccionistas
 4. Se debe poder hacer scrolldown infinito sobre la lista
 
