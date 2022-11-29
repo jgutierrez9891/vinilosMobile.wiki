@@ -32,7 +32,7 @@
 ### Mejoras
 ### [Micro optimizaciones](Micro-optimizaciones-Sprint3)
 ### [Accesibilidad](Mejoras-Accesibilidad-Sprint3)
-### [Buenas prácticas mejora consumo de memoria y evitar ANRs](Buenas-Prácticas-Memoria-Sprint3)
+### [Buenas prácticas mejora consumo de memoria y evitar ANRs](Buenas-Prácticas-Memoria)
 ### Reporte Perfilamiento
 #### [Dispositivo1](Dispositivo1-Sprint3)
 #### [Dispositivo2](Dispositivo2-Sprint3)
