@@ -3,7 +3,13 @@ A continuación, se listan las buenas prácticas en consumo de memoria y evitar 
 
 | Archivo:linea                                      | Descripción                            | Commit asociado |
 | -------------------------------------------------- | -------------------------------------- | --------------- |
-|  vinylsappg21.ui.adapters.AlbumsAdapter.kt: 20      | Uso de notifyDataSetChanged() actualiza todos los elementos cuando solo alguno de ellos cambie. Se hace ajuste para agregar la notificación por cada elemento y no sobre todo el dataset | 11d136f1835116b35aa3f9e5ecf1fec7f1b254f1 |
-|  res.values.colors.xml: 4| Color que no se usa en la aplicación. Se elimina |23f24a60902635e1de0dff27187ed96feb16c8bb|
-|  res.values.dimens.xml: 7| Dimensión que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
-|  res.values.dimens-land.xml: 2|Dimensión que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
+|  vinylsappg21.network.NetworkServiceAdapter.kt:20 | Configuración de función getAlbums para corutina | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4 |
+|  vinylsappg21.network.NetworkServiceAdapter.kt:47 | Configuración de función getAlbums para corutina | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4 |
+|  vinylsappg21.network.NetworkServiceAdapter.kt:50 | Configuración de función getAlbums para corutina | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4 |
+| vinylsappg21.repositories.AlbumsRepository.kt:9 | Configuración de función refreshData del repositorio de álbumes para corutina | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4 |
+| vinylsappg21.viewmodels.AlbumViewModel.kt:36 | Cambio en la invocación de función refreshData desde el viewModel de álbumes para corutina | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4  |
+| vinylsappg21.ui.adapters.BindingAdapters.kt:19 | Manejo de caché de imágenes con librería Picasso. Adicionalmente, se indica el archivo de imagen a mostrar cuando no se logra recuperar la imagen | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4  |
+| vinylsappg21.ui.albums.AlbumDetailActivity.kt:31 | Se cambia mecanismo de parser de fecha de publicación del álbum para que no se creen objetos innecesarios  | 787ad30ba53cf8d01d7dc8f1c29e96e1ae6457e4 |
+|  | | |
+|  | | |
+|  | | |
