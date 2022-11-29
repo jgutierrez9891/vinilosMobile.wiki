@@ -3,7 +3,10 @@ A continuación, se listan las micro-optimizaciones realizadas en el proyecto Vi
 
 | Archivo:linea                                      | Descripción                            | Commit asociado |
 | -------------------------------------------------- | -------------------------------------- | --------------- |
-|  vinylsappg21.ui.adapters.AlbumsAdapter.kt: 20      | Uso de notifyDataSetChanged() actualiza todos los elementos cuando solo alguno de ellos cambie. Se hace ajuste para agregar la notificación por cada elemento y no sobre todo el dataset | 11d136f1835116b35aa3f9e5ecf1fec7f1b254f1 |
-|  res.values.colors.xml: 4| Color que no se usa en la aplicación. Se elimina |23f24a60902635e1de0dff27187ed96feb16c8bb|
-|  res.values.dimens.xml: 7| Dimensión que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
-|  res.values.dimens-land.xml: 2|Dimensión que no se usa en la aplicación. Se elimina|23f24a60902635e1de0dff27187ed96feb16c8bb|
+|  res.layout.activity_create_album.xml: 192          | Se cambia el layout_height a 0dp para el space antes de los botones en el formulario de creación de álbum | 7e2f5c32746d0f94d308c57e0f78594be8b7406c |
+|  res.layout.activity_create_album.xml: 83         | Se cambia el layout_height a 0dp para el label de campo de fecha de publicación del álbum en el formulario de creación de álbum | 7e2f5c32746d0f94d308c57e0f78594be8b7406c |
+|  |  ||
+|  |  ||
+|  |  ||
+|  |  ||
+|  |  ||
