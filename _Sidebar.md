@@ -28,7 +28,7 @@
 ## [Sprint 3](Sprint-3)
 ### Evidencia de reuniones
 #### [Semana 7](https://uniandes.sharepoint.com/:w:/r/sites/Daily/Documentos%20compartidos/Mobile/Semana%203/Acta%20de%20reuni%C3%B3n%20-%20Semana%207.docx?d=w9dc672028c94475d8f829e7913c727d2&csf=1&web=1&e=x1Ieu8)
-#### [Semana 8]()
+#### [Semana 8](https://uniandes.sharepoint.com/:w:/s/Daily/EZf-iIVX30dBksbIGKL-WIoBfcWTZjSwFMRdh43iXMzLlg?e=7xHHFf)
 ### Mejoras
 ### [Micro optimizaciones](Micro-optimizaciones-Sprint3)
 ### [Accesibilidad](Mejoras-Accesibilidad-Sprint3)
