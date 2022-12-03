@@ -16,29 +16,30 @@ Como usuario visitante quiero ver el detalle de un coleccionista para ampliar la
 * Telefono
 * Lista de albunes del mismo
 
-### HU04:  Consultar la información detallada de un artista
+### HU07: Crear un album
 #### Descripción
-Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él
+Como coleccionista quiero agregar un álbum al listado
 
 #### Criterios de aceptación
-1. Al hacer clic en el nombre del artista en la lista de artistas se debe presentar una nueva pantalla con la información detallada del artista
-2. En la ventana de información detallada del artista debe existir un botón/enlace u otro control que permita regresar a la lista de artistas
-3. En la ventana de información detallada del artista se deben presentar los siguientes campos:
-* Nombre
-* Foto
-* Descripción
-* Fecha de nacimiento. Ejemplo de formato: 23 de febrero de 1987
-* Lista de nombres de sus álbumes
+1. Al seleccionar la opción "Agregar Nuevo Álbum" del menú Albumes, el usuario debe visualizar en la parte superior la palabra "Nuevo Album" para indicar al usuario en que lugar de la aplicación se encuentra ubicado.
+2. Debe existir un campo obligatorio de tipo texto para el nombre del Album
+3. Debe existir un campo obligatorio de tipo texto para el link de la imagen del album
+4. Debe existir un campo obligatorio de tipo fecha para la fecha de lanzamiento del album
+5. Debe existir un campo obligatorio de tipo texto para la descripción del album
+6. Debe existir un campo obligatorio de tipo dropdown para el genero del Album con las siguientes opciones: Classical, Salsa, Rock y Folk
+7. Debe existir un campo obligatorio de tipo dropdown para el sello disquero del Album con las siguientes opciones: Sony Music, EMI, Discos Fuentes, Elektra y Fania Records
+8. Debe existir un botón para agregar tracks al album
+9. Debe existir un boton para guardar el album y sus tracks
 
-### HU05: Consultar listado de Coleccionistas
+### HU08: Crear un Track
 #### Descripción
-Como usuario visitante quiero ver el listado de coleccionistas para escoger los que más me interesan
+Como coleccionista quiero agregar tracks a un album para actualizar el catalogo
 
 #### Criterios de aceptación
-1. Al hacer clic en la opción "Coleccionistas" del menú se debe presentar una vista con la lista de los Coleccionistas disponibles
-2. La lista debe presentar el nombre del Coleccionistas y su correo.
-3. La lista debe estar ordenada alfabéticamente por el nombre del Coleccionistas
-4. Se debe poder hacer scrolldown infinito sobre la lista
+1. Al seleccionar la opción "Agregar Nuevo Track" del menú "Nuevo Album", el usuario debe visualizar en la parte superior la palabra "Nuevo Track" para indicar al usuario en que lugar de la aplicación se encuentra ubicado.
+2. Debe existir un campo obligatorio de tipo texto para el nombre del Track
+3. Debe existir un campo obligatorio de tipo numerico para la duracion del Track
+4. Debe existir un botón para guardar el Track
 
 
 ## Retrospectiva
