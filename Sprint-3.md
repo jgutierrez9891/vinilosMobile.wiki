@@ -50,7 +50,7 @@ Véase estrategia de pruebas Iteración # 2
 [EstrategiaDePruebas_Iteracion2.pdf](https://github.com/jgutierrez9891/vinilosMobile/files/10052595/EstrategiaDePruebas_Iteracion2.pdf)
 
 ## Inventario de pruebas
-Inventario de pruebas realizadas [Ir a enlace](https://uniandes.sharepoint.com/:x:/s/Daily/EcLJLUZ8uApJlbP35ke4GLQBHY1rf5c_s4k1clbQlEzqbQ?e=0TtjrP)
+Inventario de pruebas realizadas [Ir a enlace](https://uniandes.sharepoint.com/:x:/s/Daily/EcTJ-dd69kxOrI16PeQsVBYB-uOWfq-ifnAMOReTpeMtVA?e=woMiJe)
 
 ## Diseño arquitectónico
 ### Modelo de componentes
