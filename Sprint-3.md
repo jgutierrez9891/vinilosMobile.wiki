@@ -43,7 +43,7 @@ Como coleccionista quiero agregar tracks a un album para actualizar el catalogo
 
 
 ## Retrospectiva
-Enlace a retrospectiva en Miro [Ir a Enlace]()
+Enlace a retrospectiva en Miro [Ir a Enlace](https://miro.com/app/board/uXjVP_K213M=/)
 
 ## Estrategia de pruebas
 Véase estrategia de pruebas Iteración # 2 
