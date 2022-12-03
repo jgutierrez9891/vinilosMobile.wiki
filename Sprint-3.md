@@ -3,15 +3,18 @@
 
 ## Historias de usuario implementadas
 
-### HU02: Consultar la información detallada de un álbum
+### HU06: Consultar Informacion detallada de coleccionista
 #### Descripción
-Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él
+Como usuario visitante quiero ver el detalle de un coleccionista para ampliar la información sobre él
 
 #### Criterios de aceptación
-1. Al hacer clic en el nombre o la portada del álbum se debe mostrar al usuario una nueva pantalla con la información detallada del álbum seleccionado.
-2. La información que se mostrará al usuario sería el nombre del álbum en la parte superior. Luego a la izquierda la portada, a la derecha la fecha de lanzamiento, género, sello disquero y la descripción del álbum.
-3. El usuario podrá hacer scroll sobre la pantalla para visualizar toda la información si no es mostrada completamente.
-4. El usuario debe tener una opción de tipo botón o link en la pantalla para regresar al catálogo de álbumes.
+1. Al hacer clic en el nombre del coleccionista en la lista de coleccionistas se debe presentar una nueva pantalla con la información detallada del coleccionista
+2. En la ventana de información detallada del coleccionista debe existir un botón/enlace u otro control que permita regresar a la lista de coleccionista
+3. En la ventana de información detallada del coleccionista se deben presentar los siguientes campos:
+* Nombre
+* Correo electronico
+* Telefono
+* Lista de albunes del mismo
 
 ### HU04:  Consultar la información detallada de un artista
 #### Descripción
