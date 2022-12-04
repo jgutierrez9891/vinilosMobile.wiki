@@ -41,21 +41,21 @@
 
 **CPU:** El consumo de procesamiento se observa con un mayor impacto al momento de cargar el listado de albumes, llegando al 11% de la capacidad total del dispositivo, con 61 hilos en ejecución:
 
-![image](https://user-images.githubusercontent.com/98657713/202933133-a4d5ce3f-1256-46ef-b206-c2b22c5be761.png)
+![image](https://user-images.githubusercontent.com/98657713/205520072-2407facd-df52-40af-8003-e11db689bf9e.png)
 
-**Memoria:** Respecto al uso de memoria se alcanza un valor pico de 133MB, ya que en este punto ya la aplicación ha almacenado la información obtenido tanto de álbumes como de artistas.
+**Memoria:** Respecto al uso de memoria se alcanza un valor pico de 143MB, ya que en este punto ya la aplicación ha almacenado la información obtenido tanto de álbumes como de artistas.
 
-![image](https://user-images.githubusercontent.com/98657713/202933144-59d99b7d-406e-43d9-9d52-79ba03a370ec.png)
+![image](https://user-images.githubusercontent.com/98657713/205520097-aaf31907-e152-4e7f-b222-9af28a91ae80.png)
 
 **Energia:** El consumo de energía se incrementa cuando se selección la opción del listado de artistas del menú y cuando se accede al detalle de uno de estos, sin embargo es valor es ligeramente menor al obtenido cuando se carga la vista de albumes, tal vez por la menor cantidad de elementos e imagenes que debe renderizar en la pantalla:
 
-![image](https://user-images.githubusercontent.com/98657713/202933162-5edea056-73e4-4f70-8447-3c31d3a2ad6b.png)
+![image](https://user-images.githubusercontent.com/98657713/205520118-ddec5752-5c78-4d59-9d2a-eff943c3636b.png)
 
 **Red:** El tráfico de datos se observa como genera un pico al realizar la petición a la API de retornar los artistas, aunque la cantidad de datos transmitidos y recibidos es menor a la de la petición enviada al API de álbumes:
 
 ![image](https://user-images.githubusercontent.com/98657713/202933183-cf3d80d8-e56d-48a5-838a-edadbbff1a7f.png)
 
-## Pruebas de perfilamiento después de la implementación de las microoptimizaciones
+## Pruebas de perfilamiento después de la implementación de las microoptimizaciones - Sprint 2
 
 #### 
 
