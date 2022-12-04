@@ -22,9 +22,9 @@
 
 ![image](https://user-images.githubusercontent.com/98657713/205519372-2b303d1c-016d-48ee-9a9c-905198c603a8.png)
 
-**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo al cargar el listado de álbumes, llegando a un valor máximo de 117MB, para luego disminuir un poco al cambiar a la vista del detalle del album:
+**Memoria:** Respecto al consumo de memoria se aprecia un mayor consumo al cargar el listado de álbumes, llegando a un valor máximo de 128MB, para luego disminuir un poco al cambiar a la vista del detalle del album:
 
-![image](https://user-images.githubusercontent.com/98657713/202932920-d39e02ed-9509-479d-a635-9fe3305a5a12.png)
+![image](https://user-images.githubusercontent.com/98657713/205519447-d68e3e57-243d-4a8e-8537-e8ed6f2d1c89.png)
 
 **Energía:** En el uso de energía los valores de consumo más altos se da presentan en tres momentos principalmente: cuando se inicia la aplicación, al abrir la actividad del listado de álbumes y luego al ver el detalle de un álbum. Este consumo de energía se da principalmente por la renderización de la vista en la pantalla para mostrar las imagenes.
 
