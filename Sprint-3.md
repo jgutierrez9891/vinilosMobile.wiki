@@ -48,7 +48,7 @@ Enlace a retrospectiva en Miro [Ir a Enlace](https://miro.com/app/board/uXjVP_K2
 ## Estrategia de pruebas
 Véase estrategia de pruebas Iteración # 3
 
-[EstrategiaDePruebas_Iteracion3.pdf](https://uniandes.sharepoint.com/:b:/s/Daily/ET_szZUEtkRKs-KLn64_Dp4Bg7nN3Waj7tHS3AikD6GHyw?e=DfYFW6)
+[EstrategiaDePruebas_Iteracion3.pdf](https://uniandes.sharepoint.com/:b:/s/Daily/EWraRUF7xNNBm_mmZ9UK6dQBbHmfu6gaoy-IBF7Mt-dctA?e=oDcysy)
 
 ## Inventario de pruebas
 Inventario de pruebas realizadas [Ir a enlace](https://uniandes.sharepoint.com/:x:/s/Daily/EcTJ-dd69kxOrI16PeQsVBYB-uOWfq-ifnAMOReTpeMtVA?e=woMiJe)
