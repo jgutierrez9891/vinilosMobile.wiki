@@ -36,3 +36,11 @@
 **Red:** 
 
 ### - Ingresar al listado de coleccionistas y ver el detalle de un coleccionista
+
+**CPU:** 
+
+**Memoria:** 
+
+**Energía:** 
+
+**Red:** 
