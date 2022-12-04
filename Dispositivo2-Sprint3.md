@@ -36,6 +36,9 @@
 
 ### - Ingresar al listado de artistas y ver el detalle de un artista
 
+![image](https://user-images.githubusercontent.com/98657713/205519910-c372de2e-c88b-41b3-8813-70599219c746.png)
+
+
 ![image](https://user-images.githubusercontent.com/98657713/202933113-ff338b81-4878-4fb3-9ab1-4ab47258509a.png)
 
 **CPU:** El consumo de procesamiento se observa con un mayor impacto al momento de cargar el listado de albumes, llegando al 11% de la capacidad total del dispositivo, con 61 hilos en ejecución:
