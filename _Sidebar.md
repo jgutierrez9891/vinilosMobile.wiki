@@ -38,4 +38,4 @@
 #### [Dispositivo2](Dispositivo2-Sprint3)
 #### [Dispositivo3](Dispositivo3-Sprint3)
 ### Reporte Accesibilidad
-#### [Reporte Accesibility Scanner](Reporte-Accesibilidad)
+#### [Reporte Accesibility Scanner](Reporte-Accesibility-Scanner)
