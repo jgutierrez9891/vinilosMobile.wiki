@@ -16,7 +16,7 @@
 
 ### - Ingreso al listado de albumes 
 
-![image](https://user-images.githubusercontent.com/98657713/202932801-3c68535a-43c2-4dbd-921e-e3156ca68e76.png)
+![image](https://user-images.githubusercontent.com/98657713/205519321-128ab1f9-31a0-4741-9f99-60f8a4d86501.png)
 
 **CPU:** En esta imagen se aprecia el uso de la CPU, principalmente el incremento en dos puntos importantes: al iniciar la aplicación, al seleccionar  el tipo de usuario invitado y al redirigirse al listado de albums
 
