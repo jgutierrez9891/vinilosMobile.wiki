@@ -22,7 +22,7 @@
 #### [Dispositivo1](Dispositivo1)
 #### [Dispositivo2](Dispositivo2)
 #### [Dispositivo3](Dispositivo3)
-
+### [Reflexión estimación iteración 2](Reflexión-estimación-iteración-2)
 ***
 
 ## [Sprint 3](Sprint-3)
