@@ -44,3 +44,13 @@
 **Energía:** 
 
 **Red:** 
+
+### - Crear un álbum
+
+**CPU:** 
+
+**Memoria:** 
+
+**Energía:** 
+
+**Red:** 
