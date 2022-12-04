@@ -10,7 +10,7 @@
 
 **CPU:** Octa-core Max 2.05GHz
 
-## Pruebas de perfilamiento antes de la implementación de las microoptimizaciones
+## Pruebas de perfilamiento antes de la implementación de las microoptimizaciones - Sprint 3
 
 #### 
 
