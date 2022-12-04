@@ -46,9 +46,9 @@ Como coleccionista quiero agregar tracks a un album para actualizar el catalogo
 Enlace a retrospectiva en Miro [Ir a Enlace](https://miro.com/app/board/uXjVP_K213M=/)
 
 ## Estrategia de pruebas
-Véase estrategia de pruebas Iteración # 2 
+Véase estrategia de pruebas Iteración # 3
 
-[EstrategiaDePruebas_Iteracion2.pdf](https://github.com/jgutierrez9891/vinilosMobile/files/10052595/EstrategiaDePruebas_Iteracion2.pdf)
+[EstrategiaDePruebas_Iteracion3.pdf](https://uniandes.sharepoint.com/:b:/s/Daily/ET_szZUEtkRKs-KLn64_Dp4Bg7nN3Waj7tHS3AikD6GHyw?e=DfYFW6)
 
 ## Inventario de pruebas
 Inventario de pruebas realizadas [Ir a enlace](https://uniandes.sharepoint.com/:x:/s/Daily/EcTJ-dd69kxOrI16PeQsVBYB-uOWfq-ifnAMOReTpeMtVA?e=woMiJe)
